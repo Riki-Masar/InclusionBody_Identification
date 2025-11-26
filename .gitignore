@@ -1,0 +1,24 @@
+# Python cache
+__pycache__/
+*.pyc
+
+# Ultralytics runs
+runs/
+runs/*
+
+# Data and outputs
+Images for IB training/
+agg_yolo_multi_v1/
+agg_analysis_outputs/
+
+# Model weights
+*.pt
+model_weights/
+
+# Large image outputs
+*.jpg
+*.jpeg
+*.png
+*.tif
+*.tiff
+*.bmp

@@ -1,0 +1,7 @@
+ultralytics
+gradio
+numpy
+pandas
+opencv-python
+pillow
+tqdm
